@@ -59,15 +59,41 @@ currently: Building smarter, more agile legged robots 🤖🎄
 
 </div>
 
-## ⭐ Featured Project
+## ⭐ Featured Projects
 
 <div align="center">
 
 <a href="https://github.com/Amaz1ng-Lorenzo/go2-nav2-amcl">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=Amaz1ng-Lorenzo&repo=go2-nav2-amcl&bg_color=0D2818&title_color=FBBF24&text_color=FFFFFF&icon_color=F87171&border_color=14532D" alt="go2-nav2-amcl" />
 </a>
+<a href="https://github.com/Amaz1ng-Lorenzo/legbot_3D_Nav">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Amaz1ng-Lorenzo&repo=legbot_3D_Nav&bg_color=0D2818&title_color=FBBF24&text_color=FFFFFF&icon_color=F87171&border_color=14532D" alt="legbot_3D_Nav" />
+</a>
+<a href="https://github.com/Amaz1ng-Lorenzo/pointfoot-legged-isaacgym">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Amaz1ng-Lorenzo&repo=pointfoot-legged-isaacgym&bg_color=0D2818&title_color=FBBF24&text_color=FFFFFF&icon_color=F87171&border_color=14532D" alt="pointfoot-legged-isaacgym" />
+</a>
+<a href="https://github.com/Amaz1ng-Lorenzo/VMTS">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Amaz1ng-Lorenzo&repo=VMTS&bg_color=0D2818&title_color=FBBF24&text_color=FFFFFF&icon_color=F87171&border_color=14532D" alt="VMTS" />
+</a>
 
 **Go2 Nav2 + AMCL navigation** — reduced lateral drift, stronger obstacle avoidance, and tuned inflation radius for smoother, safer quadruped navigation. 🎄
+
+</div>
+
+## 🏆 Trophies & Fun
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=Amaz1ng-Lorenzo&theme=matrix&no-frame=true&no-bg=true&margin-w=6&column=7" alt="GitHub trophies" />
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random dev quote" />
+
+<img src="https://readme-jokes.vercel.app/api?hideBorder" alt="Random dev joke" />
+
+<p>
+  <img src="https://komarev.com/ghpvc/?username=Amaz1ng-Lorenzo&label=Profile%20views&color=B91C1C&style=for-the-badge" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/Amaz1ng-Lorenzo?label=Followers&style=for-the-badge&color=14532D" alt="GitHub followers" />
+</p>
 
 </div>
 
