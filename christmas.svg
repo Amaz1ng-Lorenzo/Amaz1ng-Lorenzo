@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 960 150" role="img" aria-label="Snow falling around glowing Christmas trees and a gift">
+  <defs><linearGradient id="night" x2="1" y2="0"><stop stop-color="#0c3328"/><stop offset=".5" stop-color="#48252c"/><stop offset="1" stop-color="#0c3328"/></linearGradient></defs>
+  <rect width="960" height="150" rx="14" fill="url(#night)"/>
+  <path d="M0 127 Q120 106 240 130 T480 128 T720 130 T960 125 V150 H0Z" fill="#dcefe9" opacity=".18"/>
+  <path d="M0 16 Q120 53 240 16 T480 16 T720 16 T960 16" fill="none" stroke="#d6ba71" stroke-width="2" opacity=".7"/>
+  <g fill="#f7d67d">
+    <circle cx="60" cy="29" r="4"><animate attributeName="opacity" values=".35;1;.35" dur="2.4s" repeatCount="indefinite"/></circle>
+    <circle cx="180" cy="29" r="4"><animate attributeName="opacity" values="1;.25;1" dur="2.7s" repeatCount="indefinite"/></circle>
+    <circle cx="300" cy="4" r="4"><animate attributeName="opacity" values=".3;1;.3" dur="2.3s" repeatCount="indefinite"/></circle>
+    <circle cx="420" cy="4" r="4"><animate attributeName="opacity" values="1;.25;1" dur="2.8s" repeatCount="indefinite"/></circle>
+    <circle cx="540" cy="29" r="4"><animate attributeName="opacity" values=".3;1;.3" dur="2.5s" repeatCount="indefinite"/></circle>
+    <circle cx="660" cy="29" r="4"><animate attributeName="opacity" values="1;.25;1" dur="2.2s" repeatCount="indefinite"/></circle>
+    <circle cx="780" cy="4" r="4"><animate attributeName="opacity" values=".3;1;.3" dur="2.9s" repeatCount="indefinite"/></circle>
+    <circle cx="900" cy="4" r="4"><animate attributeName="opacity" values="1;.25;1" dur="2.4s" repeatCount="indefinite"/></circle>
+  </g>
+  <g id="tree">
+    <rect x="154" y="113" width="12" height="18" rx="2" fill="#a87b58"/>
+    <path d="M160 34 L137 70 H147 L128 95 H140 L119 119 H201 L180 95 H192 L173 70 H183Z" fill="#257957" stroke="#8bc7a1" stroke-width="1.5"/>
+    <path d="M160 20 l3.5 7 7.7 1.1 -5.6 5.4 1.3 7.7 -6.9-3.6 -6.9 3.6 1.3-7.7 -5.6-5.4 7.7-1.1Z" fill="#f7d67d"><animate attributeName="opacity" values=".55;1;.55" dur="2.6s" repeatCount="indefinite"/></path>
+    <g fill="#f4c75b"><circle cx="155" cy="60" r="3"/><circle cx="171" cy="79" r="3"/><circle cx="143" cy="101" r="3"/><circle cx="178" cy="108" r="3"/><animate attributeName="opacity" values=".4;1;.4" dur="2s" repeatCount="indefinite"/></g>
+    <g fill="#f17b78"><circle cx="165" cy="69" r="3"/><circle cx="151" cy="90" r="3"/><circle cx="170" cy="99" r="3"/><animate attributeName="opacity" values="1;.4;1" dur="2.5s" repeatCount="indefinite"/></g>
+  </g>
+  <use xlink:href="#tree" x="640"/>
+  <g>
+    <animateTransform attributeName="transform" type="rotate" values="-3 480 113;3 480 113;-3 480 113" dur="4s" repeatCount="indefinite"/>
+    <rect x="447" y="94" width="66" height="42" rx="4" fill="#b44851" stroke="#f1c975" stroke-width="2"/>
+    <path d="M477 94 h6 v42 h-6z M447 109 h66 v6 h-66z" fill="#f1c975"/>
+    <path d="M480 94 C459 93 459 77 470 82 Q477 84 480 94 C483 84 490 82 492 82 C503 77 503 93 480 94Z" fill="none" stroke="#f1c975" stroke-width="4"/>
+  </g>
+  <g fill="#effaf7">
+    <circle cx="70" r="3" opacity=".8"><animate attributeName="cy" from="-8" to="152" dur="5s" repeatCount="indefinite"/></circle>
+    <circle cx="260" r="2" opacity=".65"><animate attributeName="cy" from="-8" to="152" dur="6s" begin="-2s" repeatCount="indefinite"/></circle>
+    <circle cx="340" r="3" opacity=".8"><animate attributeName="cy" from="-8" to="152" dur="4.8s" begin="-3s" repeatCount="indefinite"/></circle>
+    <circle cx="405" r="2" opacity=".65"><animate attributeName="cy" from="-8" to="152" dur="5.6s" begin="-1s" repeatCount="indefinite"/></circle>
+    <circle cx="555" r="3" opacity=".8"><animate attributeName="cy" from="-8" to="152" dur="5.3s" begin="-4s" repeatCount="indefinite"/></circle>
+    <circle cx="620" r="2" opacity=".65"><animate attributeName="cy" from="-8" to="152" dur="4.7s" begin="-2s" repeatCount="indefinite"/></circle>
+    <circle cx="700" r="3" opacity=".8"><animate attributeName="cy" from="-8" to="152" dur="6.2s" begin="-1s" repeatCount="indefinite"/></circle>
+    <circle cx="895" r="2" opacity=".7"><animate attributeName="cy" from="-8" to="152" dur="5.4s" begin="-3s" repeatCount="indefinite"/></circle>
+  </g>
+</svg>
