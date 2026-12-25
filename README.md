@@ -1,11 +1,7 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:14532D,50:B91C1C,100:14532D&height=240&section=header&text=%F0%9F%8E%84%20Lorenzo%20%F0%9F%8E%84&fontSize=68&fontColor=ffffff&fontAlignY=36&desc=Merry%20Christmas%20%C2%B7%20Robotics%20%C2%B7%20Reinforcement%20Learning%20%C2%B7%20Embodied%20AI&descAlignY=58&descSize=19" alt="Lorenzo — Merry Christmas, Robotics, Reinforcement Learning, Embodied AI" />
-<img width="100%" src="https://raw.githubusercontent.com/Amaz1ng-Lorenzo/Amaz1ng-Lorenzo/refs/heads/main/christmas.svg" alt="Animated Christmas scene with falling snow, lights, trees and a gift" />
+<img width="100%" src="https://raw.githubusercontent.com/Amaz1ng-Lorenzo/Amaz1ng-Lorenzo/7297b5e/christmas.svg" alt="Merry Christmas from Lorenzo: a snowy winter landscape with a robot" />
 
-<a href="https://github.com/Amaz1ng-Lorenzo">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=F87171&center=true&vCenter=true&width=820&lines=%F0%9F%8E%85+Merry+Christmas+from+Lorenzo!;Teaching+robots+to+move%2C+navigate+and+understand;%E2%9D%84%EF%B8%8F+Quadruped+locomotion+%C3%97+Reinforcement+Learning;Sim2Sim+%E2%86%92+Sim2Real+%E2%86%92+Real+robots+%F0%9F%A6%8C" alt="Merry Christmas from Lorenzo — teaching robots to move, navigate and understand" />
-</a>
 
 <p>
   <img src="https://img.shields.io/badge/Python-14532D?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
@@ -16,7 +12,6 @@
   <img src="https://img.shields.io/badge/MuJoCo-B91C1C?style=for-the-badge" alt="MuJoCo" />
 </p>
 
-❄️ 🎄 ⭐ 🎁 ⭐ 🎄 ❄️
 
 </div>
 
