@@ -1,40 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 960 150" role="img" aria-label="Snow falling around glowing Christmas trees and a gift">
-  <defs><linearGradient id="night" x2="1" y2="0"><stop stop-color="#0c3328"/><stop offset=".5" stop-color="#48252c"/><stop offset="1" stop-color="#0c3328"/></linearGradient></defs>
-  <rect width="960" height="150" rx="14" fill="url(#night)"/>
-  <path d="M0 127 Q120 106 240 130 T480 128 T720 130 T960 125 V150 H0Z" fill="#dcefe9" opacity=".18"/>
-  <path d="M0 16 Q120 53 240 16 T480 16 T720 16 T960 16" fill="none" stroke="#d6ba71" stroke-width="2" opacity=".7"/>
-  <g fill="#f7d67d">
-    <circle cx="60" cy="29" r="4"><animate attributeName="opacity" values=".35;1;.35" dur="2.4s" repeatCount="indefinite"/></circle>
-    <circle cx="180" cy="29" r="4"><animate attributeName="opacity" values="1;.25;1" dur="2.7s" repeatCount="indefinite"/></circle>
-    <circle cx="300" cy="4" r="4"><animate attributeName="opacity" values=".3;1;.3" dur="2.3s" repeatCount="indefinite"/></circle>
-    <circle cx="420" cy="4" r="4"><animate attributeName="opacity" values="1;.25;1" dur="2.8s" repeatCount="indefinite"/></circle>
-    <circle cx="540" cy="29" r="4"><animate attributeName="opacity" values=".3;1;.3" dur="2.5s" repeatCount="indefinite"/></circle>
-    <circle cx="660" cy="29" r="4"><animate attributeName="opacity" values="1;.25;1" dur="2.2s" repeatCount="indefinite"/></circle>
-    <circle cx="780" cy="4" r="4"><animate attributeName="opacity" values=".3;1;.3" dur="2.9s" repeatCount="indefinite"/></circle>
-    <circle cx="900" cy="4" r="4"><animate attributeName="opacity" values="1;.25;1" dur="2.4s" repeatCount="indefinite"/></circle>
-  </g>
-  <g id="tree">
-    <rect x="154" y="113" width="12" height="18" rx="2" fill="#a87b58"/>
-    <path d="M160 34 L137 70 H147 L128 95 H140 L119 119 H201 L180 95 H192 L173 70 H183Z" fill="#257957" stroke="#8bc7a1" stroke-width="1.5"/>
-    <path d="M160 20 l3.5 7 7.7 1.1 -5.6 5.4 1.3 7.7 -6.9-3.6 -6.9 3.6 1.3-7.7 -5.6-5.4 7.7-1.1Z" fill="#f7d67d"><animate attributeName="opacity" values=".55;1;.55" dur="2.6s" repeatCount="indefinite"/></path>
-    <g fill="#f4c75b"><circle cx="155" cy="60" r="3"/><circle cx="171" cy="79" r="3"/><circle cx="143" cy="101" r="3"/><circle cx="178" cy="108" r="3"/><animate attributeName="opacity" values=".4;1;.4" dur="2s" repeatCount="indefinite"/></g>
-    <g fill="#f17b78"><circle cx="165" cy="69" r="3"/><circle cx="151" cy="90" r="3"/><circle cx="170" cy="99" r="3"/><animate attributeName="opacity" values="1;.4;1" dur="2.5s" repeatCount="indefinite"/></g>
-  </g>
-  <use xlink:href="#tree" x="640"/>
-  <g>
-    <animateTransform attributeName="transform" type="rotate" values="-3 480 113;3 480 113;-3 480 113" dur="4s" repeatCount="indefinite"/>
-    <rect x="447" y="94" width="66" height="42" rx="4" fill="#b44851" stroke="#f1c975" stroke-width="2"/>
-    <path d="M477 94 h6 v42 h-6z M447 109 h66 v6 h-66z" fill="#f1c975"/>
-    <path d="M480 94 C459 93 459 77 470 82 Q477 84 480 94 C483 84 490 82 492 82 C503 77 503 93 480 94Z" fill="none" stroke="#f1c975" stroke-width="4"/>
-  </g>
-  <g fill="#effaf7">
-    <circle cx="70" r="3" opacity=".8"><animate attributeName="cy" from="-8" to="152" dur="5s" repeatCount="indefinite"/></circle>
-    <circle cx="260" r="2" opacity=".65"><animate attributeName="cy" from="-8" to="152" dur="6s" begin="-2s" repeatCount="indefinite"/></circle>
-    <circle cx="340" r="3" opacity=".8"><animate attributeName="cy" from="-8" to="152" dur="4.8s" begin="-3s" repeatCount="indefinite"/></circle>
-    <circle cx="405" r="2" opacity=".65"><animate attributeName="cy" from="-8" to="152" dur="5.6s" begin="-1s" repeatCount="indefinite"/></circle>
-    <circle cx="555" r="3" opacity=".8"><animate attributeName="cy" from="-8" to="152" dur="5.3s" begin="-4s" repeatCount="indefinite"/></circle>
-    <circle cx="620" r="2" opacity=".65"><animate attributeName="cy" from="-8" to="152" dur="4.7s" begin="-2s" repeatCount="indefinite"/></circle>
-    <circle cx="700" r="3" opacity=".8"><animate attributeName="cy" from="-8" to="152" dur="6.2s" begin="-1s" repeatCount="indefinite"/></circle>
-    <circle cx="895" r="2" opacity=".7"><animate attributeName="cy" from="-8" to="152" dur="5.4s" begin="-3s" repeatCount="indefinite"/></circle>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 960 320" role="img" aria-label="Merry Christmas from Lorenzo">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071a27"/><stop offset=".55" stop-color="#103b3a"/><stop offset="1" stop-color="#102c35"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#d7a85c" stop-opacity=".27"/><stop offset="1" stop-color="#d7a85c" stop-opacity="0"/></radialGradient>
+    <linearGradient id="snow" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#d7e8df"/><stop offset="1" stop-color="#a4c8c7"/></linearGradient>
+    <clipPath id="frame"><rect width="960" height="320" rx="18"/></clipPath>
+    <g id="fir"><path d="M0 -104 L-24 -65 H-14 L-34 -34 H-20 L-45 0 H45 L20 -34 H34 L14 -65 H24 Z" fill="#164940"/><path d="M0 -104 L-14 -80 L0 -85 L14 -80 Z M-22 -50 Q0 -58 22 -50 M-31 -19 Q0 -28 31 -19" fill="none" stroke="#c6ded3" stroke-width="3" stroke-linecap="round" opacity=".8"/><path d="M0 0 V10" stroke="#876d54" stroke-width="6"/></g>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="960" height="320" fill="url(#sky)"/>
+    <ellipse cx="480" cy="112" rx="340" ry="190" fill="url(#glow)"/>
+    <circle cx="808" cy="66" r="52" fill="url(#glow)"/><circle cx="808" cy="66" r="21" fill="#f1d8a0" opacity=".88"/><circle cx="817" cy="60" r="20" fill="#173b3b"/>
+    <path d="M0 241 Q85 182 170 232 Q252 190 338 241 Q429 207 510 243 Q621 196 708 235 Q829 180 960 237 V320 H0Z" fill="#1d514d"/>
+    <path d="M0 258 Q107 225 218 253 T450 252 T700 249 T960 246 V320 H0Z" fill="#2d6259"/>
+    <path d="M0 280 Q105 251 216 271 T466 274 T710 269 T960 270 V320 H0Z" fill="url(#snow)"/>
+    <path d="M0 301 Q150 273 320 298 T650 297 T960 295 V320 H0Z" fill="#edf5e9" opacity=".85"/>
+    <g opacity=".8"><use xlink:href="#fir" transform="translate(40 276) scale(.65)"/><use xlink:href="#fir" transform="translate(179 270) scale(.68)"/><use xlink:href="#fir" transform="translate(784 270) scale(.66)"/><use xlink:href="#fir" transform="translate(925 275) scale(.72)"/></g>
+    <use xlink:href="#fir" transform="translate(105 282) scale(1.08)"/><use xlink:href="#fir" transform="translate(860 282) scale(1.06)"/>
+    <g fill="#f3cf86"><circle cx="97" cy="207" r="3"/><circle cx="114" cy="225" r="2.5"/><circle cx="88" cy="242" r="2.6"/><circle cx="120" cy="258" r="3"/><circle cx="852" cy="207" r="3"/><circle cx="870" cy="227" r="2.5"/><circle cx="845" cy="244" r="2.8"/><circle cx="875" cy="260" r="3"><animate attributeName="opacity" values=".4;1;.4" dur="2.5s" repeatCount="indefinite"/></circle></g>
+    <g fill="#efd397" opacity=".8"><path d="M222 47 l3 -9 3 9 9 3 -9 3 -3 9 -3 -9 -9 -3Z"><animate attributeName="opacity" values=".3;1;.3" dur="3.4s" repeatCount="indefinite"/></path><path d="M731 115 l2 -6 2 6 6 2 -6 2 -2 6 -2 -6 -6 -2Z"><animate attributeName="opacity" values="1;.25;1" dur="4s" repeatCount="indefinite"/></path><circle cx="164" cy="88" r="1.8"/><circle cx="308" cy="35" r="1.5"/><circle cx="668" cy="45" r="1.7"/><circle cx="886" cy="125" r="1.5"/></g>
+    <g fill="#fffdf0" opacity=".7"><animateTransform attributeName="transform" type="translate" from="0 -55" to="18 55" dur="9s" repeatCount="indefinite"/><circle cx="65" cy="32" r="2"/><circle cx="145" cy="135" r="1.5"/><circle cx="252" cy="76" r="2"/><circle cx="332" cy="195" r="1.5"/><circle cx="413" cy="22" r="1.7"/><circle cx="540" cy="188" r="1.6"/><circle cx="619" cy="68" r="2"/><circle cx="707" cy="175" r="1.7"/><circle cx="820" cy="100" r="2"/><circle cx="916" cy="44" r="1.5"/><circle cx="34" cy="220" r="1.5"/><circle cx="282" cy="264" r="1.7"/><circle cx="752" cy="246" r="1.5"/><circle cx="906" cy="214" r="2"/></g>
+    <g fill="#e7f3e9" opacity=".5"><animateTransform attributeName="transform" type="translate" from="0 -40" to="-15 60" dur="14s" repeatCount="indefinite"/><circle cx="25" cy="85" r="1"/><circle cx="195" cy="40" r="1.5"/><circle cx="292" cy="144" r="1"/><circle cx="380" cy="105" r="1"/><circle cx="503" cy="51" r="1.4"/><circle cx="583" cy="234" r="1.3"/><circle cx="695" cy="31" r="1"/><circle cx="772" cy="137" r="1"/><circle cx="890" cy="177" r="1.4"/></g>
+    <g text-anchor="middle"><text x="480" y="76" fill="#e8c78e" font-family="Arial,sans-serif" font-size="15" letter-spacing="5">MERRY CHRISTMAS</text><path d="M310 70 H365 M595 70 H650" stroke="#d4b47c" stroke-width="1" opacity=".7"/><text x="480" y="151" fill="#fff9e9" font-family="Georgia,serif" font-size="72" letter-spacing="1">Lorenzo</text><path d="M430 175 H466 M494 175 H530" stroke="#d4b47c" stroke-width="1"/><path d="M480 169 l6 6 -6 6 -6 -6Z" fill="#e8c78e"/><text x="480" y="209" fill="#d5e8dd" font-family="Arial,sans-serif" font-size="16" letter-spacing="2">ROBOTICS  ·  REINFORCEMENT LEARNING  ·  EMBODIED AI</text></g>
+    <g transform="translate(685 258)"><ellipse cx="28" cy="34" rx="42" ry="4" fill="#8eaaa3" opacity=".35"/><path d="M8 16 L4 27 L-2 32 M20 16 L19 27 L13 32 M43 16 L47 26 L42 32 M51 15 L57 26 L62 32" fill="none" stroke="#28504c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><rect x="5" y="-2" width="48" height="21" rx="7" fill="#255b55"/><rect x="47" y="-9" width="20" height="17" rx="5" fill="#326b61"/><circle cx="61" cy="-3" r="2" fill="#f6d489"/><path d="M37 -2 q5 5 11 3 l-3 8 q-6 -1 -10 -5Z" fill="#b84c4b"/><path d="M35 3 l-4 10 7 -2 3 -7" fill="#cf635b"/></g>
+    <rect x="9" y="9" width="942" height="302" rx="12" fill="none" stroke="#ddc295" stroke-opacity=".38"/>
   </g>
 </svg>
